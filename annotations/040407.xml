@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<annotation>
+	<filename>040407.png</filename>
+	<size>
+		<width>2325</width>
+		<height>1155</height>
+	</size>
+	<object>
+		<name>pvc</name>
+		<bndbox>
+			<xmin>894</xmin>
+			<xmax>1008</xmax>
+			<ymin>256</ymin>
+			<ymax>302</ymax>
+		</bndbox>
+	</object>
+</annotation>
