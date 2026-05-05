@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 path: /root/xhm/yinbi/dataset
+=======
+path: C:/Users/Jelly/Desktop/111/yinbi/dataset
+>>>>>>> f63dc5c5e6d49d0d2a1a555cea0991860ec7e9ae
 train: train/images
 val: val/images
 
