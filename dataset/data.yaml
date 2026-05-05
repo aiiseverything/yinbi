@@ -1,7 +1,8 @@
-path: C:/Users/Lenovo/Desktop/仿真1/dataset
+path: /root/xhm/yinbi/dataset
 train: train/images
 val: val/images
 
-nc: 1
+nc: 2
 names:
-  0: PVC_pipe
+  0: steel
+  1: pipe

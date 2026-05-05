@@ -26,7 +26,7 @@ RANDOM_SEED = 42
 EPOCHS = 100
 BATCH_SIZE = 16
 IMG_SIZE = 640  # 0 表示使用原始分辨率，不缩放
-DEVICE = 0  # GPU编号，无GPU时改为 "cpu"
+DEVICE = "cpu"  # GPU编号，无GPU时改为 "cpu"
 
 
 # ======================== 1. 构建数据集目录结构 ========================
@@ -75,9 +75,10 @@ def create_data_yaml():
         f"train: train/images\n"
         f"val: val/images\n"
         f"\n"
-        f"nc: 1\n"
+        f"nc: 2\n"  # 改为 2 个类别
         f"names:\n"
-        f"  0: PVC_pipe\n"
+        f"  0: steel\n"   # 类别 0: steel（钢材）
+        f"  1: pipe\n"  # 类别 1: pipe（管道）
     )
     yaml_path.write_text(content, encoding="utf-8")
     print(f"data.yaml 已生成: {yaml_path}")

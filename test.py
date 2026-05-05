@@ -20,7 +20,7 @@ DATA_YAML = DATASET_DIR / "data.yaml"
 WEIGHTS = ROOT / "runs" / "yolov8n_pvc" / "weights" / "best.pt"
 
 IMG_SIZE = 640  # 0 表示使用原始分辨率，不缩放
-DEVICE = 0  # GPU编号，无GPU时改为 "cpu"
+DEVICE =  "cpu"  # GPU编号，无GPU时改为 "cpu"
 CONF_THRESH = 0.25  # 置信度阈值
 IOU_THRESH = 0.45   # NMS IoU 阈值
 
@@ -192,7 +192,7 @@ if __name__ == "__main__":
         help="结果保存目录（可选）",
     )
     parser.add_argument(
-        "--weights", default="D:\\仿真1\\runs\\yolov8n_pvc\\weights\\best.pt",
+        "--weights", default="./runs/yolov8n_pvc-3/weights/best.pt",
         help="自定义权重路径（默认使用训练最佳权重）",
     )
     args = parser.parse_args()
